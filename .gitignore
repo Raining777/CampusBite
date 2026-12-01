@@ -11,3 +11,5 @@
 .shots/package*.json
 
 .shots/seedtest.js
+
+/deploy-cb/
