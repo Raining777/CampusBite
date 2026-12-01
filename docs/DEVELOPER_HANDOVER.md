@@ -32,7 +32,7 @@ database/schema.sql     tables, constraints (CHECK, unique, foreign keys)
 database/seed.sql       demo data, test accounts
 public/assets/app.css   design system (tokens, components, responsive)
 public/assets/app.js    steppers, strength hint, double-submit guard, sticky header
-docs/TESTER_GUIDE.md    one-page user guide for the partner test group
+docs/TESTER_GUIDE.md    English site access and full-workflow tester guide
 ```
 
 ## 3. Feature map (Project Profile functions F01–F08)
@@ -91,7 +91,7 @@ Playwright scripts that drive an installed Chrome (no browser download; `npm i p
 
 - [x] Login/registration converted to a web application with server-side validation
 - [x] Additional functions built (menu, cart, ordering, status tracking, vendor and admin management)
-- [x] Test accounts and one-page user guide (`docs/TESTER_GUIDE.md`)
+- [x] Test accounts and [English test instructions](TESTER_GUIDE.md)
 - [x] 4 realistic defects seeded on branch `sa3-test-v1`
 - [ ] **Upload the hidden bug log to the hidden Moodle section before Phase 2** (local file `docs/HIDDEN_BUG_LOG.md` — not committed)
 - [ ] Deploy the test build where the partner group can reach it (lab network or free cloud tier) and share its URL plus `docs/TESTER_GUIDE.md`

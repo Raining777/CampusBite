@@ -24,7 +24,7 @@ docker compose up --build -d
 docker compose exec web php bin/install.php --demo
 ```
 
-Open `http://127.0.0.1:8080/`. See [the one-page tester guide](docs/TESTER_GUIDE.md) for accounts and tasks. The default port is bound to this machine. Set `CAMPUSBITE_WEB_PORT` in `.env` if 8080 is occupied.
+Open `http://127.0.0.1:8080/`. See the [English tester guide](docs/TESTER_GUIDE.md) for hosted-site access, role accounts, walkthroughs, and test cases. The default port is bound to this machine. Set `CAMPUSBITE_WEB_PORT` in `.env` if 8080 is occupied.
 
 ## Run with an existing PHP and MySQL installation
 
